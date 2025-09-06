@@ -1,0 +1,14 @@
+C:\Users\Asus User\cs1420\homework2\bin\Debug\net9.0\homework2.exe
+C:\Users\Asus User\cs1420\homework2\bin\Debug\net9.0\homework2.deps.json
+C:\Users\Asus User\cs1420\homework2\bin\Debug\net9.0\homework2.runtimeconfig.json
+C:\Users\Asus User\cs1420\homework2\bin\Debug\net9.0\homework2.dll
+C:\Users\Asus User\cs1420\homework2\bin\Debug\net9.0\homework2.pdb
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\homework2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\homework2.AssemblyInfoInputs.cache
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\homework2.AssemblyInfo.cs
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\homework2.csproj.CoreCompileInputs.cache
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\homework2.dll
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\refint\homework2.dll
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\homework2.pdb
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\homework2.genruntimeconfig.cache
+C:\Users\Asus User\cs1420\homework2\obj\Debug\net9.0\ref\homework2.dll
